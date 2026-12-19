@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kshema Bone &amp; Joint Clinic | Orthopaedic and fracture care</title>
 <meta name="description" content="Orthopaedic clinic for knee, back, shoulder and joint pain, fractures, sports injuries and children's bone care. Call, message on WhatsApp or walk in. Sample website design.">
-<meta name="theme-color" content="#FAFBFD">
+<meta name="theme-color" content="#faf7ef">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kshema Bone &amp; Joint Clinic">
 <meta property="og:description" content="Bone and joint pain, looked at carefully. Call, WhatsApp or walk in.">
 <script>document.documentElement.className += ' js';</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Public+Sans:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
 
 <!-- Structured data for Google. Replace every value with the clinic's real details. -->
 <script type="application/ld+json">
@@ -39,19 +39,20 @@
 
 <style>
 :root{
-  --paper:#FAFBFD;
-  --wash:#EEF3F9;
-  --ink:#101B35;
-  --ink-soft:#46506B;
-  --rule:#C9D2E0;
-  --blue:#2236A8;
-  --blue-dark:#182A87;
-  --marker:#FFE066;
-  --green:#11875A;
-  --green-dark:#0C6B46;
-  --serif:'Young Serif',Georgia,'Times New Roman',serif;
-  --sans:'Public Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
-  --hand:'Kalam','Segoe Print','Bradley Hand',cursive;
+  --paper:#faf8f2;
+  --wash:#f0ede3;
+  --ink:#102f2c;
+  --ink-soft:#53605b;
+  --rule:#d7d4c7;
+  --blue:#18483f;
+  --blue-dark:#0d332e;
+  --marker:#eee1c4;
+  --green:var(--blue);
+  --green-dark:var(--blue-dark);
+  --sans:'DM Sans',Arial,sans-serif;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --brass:#886633;
+  --hand:var(--sans);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -65,23 +66,93 @@ p{margin:0 0 1rem}
 .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:99}
 .skip:focus{left:0}
 
-/* Letterhead */
-.letterhead{border-bottom:3px solid var(--blue);background:var(--paper)}
-.lh-grid{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1rem .7rem}
-.brand{display:flex;gap:.75rem;align-items:center;text-decoration:none}
-.bone{width:44px;height:44px;flex:none;color:var(--blue)}
-.brand strong{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(1.15rem,1vw + 1rem,1.7rem);line-height:1.1}
-.brand small{display:block;color:var(--ink-soft);font-size:.9rem}
-.lh-contact{display:flex;flex-direction:column;align-items:flex-end;gap:.1rem;text-align:right}
-.lh-phone{font-family:var(--serif);font-size:1.5rem;line-height:1.1;color:var(--blue);text-decoration:none;white-space:nowrap}
-.status{display:inline-flex;align-items:center;gap:.45rem;font-size:.9rem;color:var(--ink-soft);margin:0}
-.status::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--ink-soft);flex:none}
-.status[data-state="open"]{color:var(--green-dark);font-weight:600}
-.status[data-state="open"]::before{background:var(--green)}
-.nav{display:flex;gap:1.6rem;padding-block:.2rem .6rem;overflow-x:auto;font-weight:500;font-size:.98rem}
-.nav a{text-decoration:none;padding:.4rem 0;border-bottom:2px solid transparent;white-space:nowrap}
-.nav a:hover{border-bottom-color:var(--blue)}
 
+.wrap{width:min(89%,1440px)}
+.letterhead{border-bottom:1px solid var(--rule);position:relative;z-index:3}
+.bar,.brand,.links,.book,.controls,.topics,.paging,.options{display:flex;align-items:center}
+.bar,.controls{justify-content:space-between}
+.bar{min-height:94px;font-size:14px;font-weight:500}
+.bar a,.options a{text-decoration:none}
+.brand{gap:15px;line-height:1}
+.brand strong{display:block;font:600 32px/.92 var(--serif);letter-spacing:.01em}
+.brand small{font-size:9px;letter-spacing:.16em;text-transform:uppercase}
+.monogram{display:grid;place-items:center;border:1px solid #ac8c55;width:40px;height:53px;border-radius:50%;font:italic 500 34px/1 var(--serif);color:var(--brass);position:relative}
+.monogram:after{content:'';position:absolute;inset:3px;border:1px solid #b99c655e;border-radius:50%}
+.links{gap:2.2vw}
+.links a:hover,.phone:hover,.options a:last-child:hover{color:var(--brass);text-decoration:underline}
+.book{background:var(--blue);color:white;gap:24px;border-radius:3px;padding:15px 25px;font-weight:500;font-size:15px}
+.book:hover{background:var(--blue-dark)}
+.book span,.options a:last-child span{font-size:21px;line-height:1}
+.menu{display:none}
+.showcase{background:radial-gradient(ellipse at 76% 44%,#fffef9 0%,#ede7da 32%,transparent 64%),linear-gradient(105deg,#faf8f2,#f5f1e8);overflow:hidden}
+.stage{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:clamp(550px,72svh,850px)}
+.copy{position:relative;z-index:1;padding:50px 0}
+.eyebrow{display:flex;gap:16px;align-items:center;color:var(--brass);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.21em;margin-bottom:28px}
+.eyebrow:before{content:'';width:44px;height:1px;background:currentColor}
+h1{font:500 clamp(62px,7.9vw,134px)/.91 var(--serif);letter-spacing:-.055em}
+h1 em{display:block;font-style:italic;color:var(--blue)}
+.intro{font-size:clamp(16px,1.22vw,20px);max-width:415px;line-height:1.7;color:var(--ink-soft);margin:30px 0 36px}
+.options{gap:34px;font-size:14px;font-weight:500}
+.options a:last-child{border-bottom:1px solid #b9a783;padding:5px 0}
+.options a:last-child span{margin-left:10px;color:var(--brass)}
+.model{isolation:isolate;overflow:hidden;position:relative;margin:0;height:clamp(520px,70svh,840px);mix-blend-mode:multiply}
+.model:before,.model:after{content:'';position:absolute;border:1px solid #a486514a;border-radius:50%;width:min(88%,57svh);aspect-ratio:1;left:50%;top:50%;translate:-50% -50%;pointer-events:none}
+.model:after{scale:.78;border-color:#a486512b}
+.model img{width:100%;height:100%;filter:saturate(.62);object-fit:contain;transition:transform .5s}
+.model button{position:relative;mix-blend-mode:multiply;display:block;width:100%;height:100%;background:none;border:0;padding:4% 0;cursor:zoom-in}
+.model button[aria-pressed=true]{cursor:zoom-out}
+.model button[aria-pressed=true] img{transform:scale(1.35)}
+.model figcaption{position:absolute;right:0;top:39%;font:italic 500 18px var(--serif);color:#775a2c;pointer-events:none}
+.model figcaption:before{content:'';display:inline-block;width:5vw;margin-right:10px;border-top:1px solid;vertical-align:middle}
+.controls{position:relative;min-height:102px;background:var(--ink);color:var(--paper);box-shadow:0 0 0 100vw var(--ink);clip-path:inset(0 -100vw)}
+.controls button,.menu{font:500 15px var(--sans);border:1px solid #adc6c2;border-radius:40px;background:transparent;color:inherit;cursor:pointer;padding:12px 24px}
+.topics{gap:clamp(28px,5vw,95px)}
+.topics button{position:relative;border:0;border-radius:0;padding:10px 0;font:500 clamp(23px,2vw,34px) var(--serif);color:#c0ccc6}
+.topics button:after{content:'';position:absolute;bottom:3px;left:0;width:100%;height:1px;background:#ddc392;transform:scaleX(0);transition:transform .35s}
+.topics button[aria-pressed=true],.topics button:hover{color:#f2d9ab}
+.topics button[aria-pressed=true]:after,.topics button:hover:after{transform:scaleX(1)}
+.controls button:focus-visible{outline-color:#eed2a2}
+.paging{gap:12px;padding-right:5px}
+.paging button{width:46px;height:46px;padding:0;font-size:22px;border-color:#ffffff59;transition:background .25s}
+.paging button:hover{background:#ffffff20}
+.paging output{margin-right:20px;font-size:13px;word-spacing:6px;letter-spacing:.12em;color:#e2ceab}
+@media(max-width:1100px){
+  .phone{display:none}
+  .model figcaption{top:9%}
+  .options{gap:18px}
+}
+@media(max-width:900px){
+  .menu{display:block;padding:9px 16px}
+  .bar{min-height:72px;gap:12px}
+  .bar .book{margin-left:auto}
+  .links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:20px 6%;box-shadow:0 15px 20px #14353512}
+  .links.open{display:grid;gap:20px}
+  .topics{gap:4vw}
+  .row{grid-template-columns:1fr;gap:.4rem}
+  .paging button{padding:0;width:40px;height:40px}
+  .stage{grid-template-columns:55% 45%}
+  .options{flex-wrap:wrap}
+}
+@media(max-width:760px){
+  .bar .book,.model figcaption,.paging output{display:none}
+  .stage{display:flex;flex-direction:column;align-items:stretch}
+  .copy{padding:36px 0 0}
+  h1{font-size:clamp(57px,16vw,88px)}
+  .brand strong{font-size:26px}
+  .monogram{width:32px;height:44px;font-size:27px}
+  .intro{margin:18px 0 22px;font-size:16px}
+  .eyebrow{margin-bottom:16px;font-size:10px}
+  .book,.options{font-size:14px;gap:10px}
+  .book{padding:13px 16px}
+  .model:before,.model:after{width:min(75%,31svh)}
+  .model{height:clamp(232px,34svh,370px);margin:8px 0}
+  .controls{min-height:74px;overflow:visible;clip-path:none;box-shadow:none;width:100%;padding-inline:6%}
+  .topics{width:100%;justify-content:space-between;gap:3px}
+  .topics button{font-size:clamp(17px,5.6vw,23px)}
+  .paging{position:absolute;bottom:calc(100% + 24px);right:6%;justify-content:space-between;width:88%;pointer-events:none;color:var(--ink)}
+  .paging button{pointer-events:auto;border-color:#a59c83}
+  .chat-fab{transition:opacity .3s}
+}
 /* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3rem;padding:.65rem 1.3rem;border-radius:.4rem;border:2px solid var(--blue);font:600 1rem var(--sans);text-decoration:none;cursor:pointer}
 .btn svg{width:1.2rem;height:1.2rem;flex:none}
@@ -92,42 +163,19 @@ p{margin:0 0 1rem}
 .btn-line{background:transparent;color:var(--blue)}
 .btn-line:hover{background:var(--wash)}
 
-/* Hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(1.5rem,4vw,4.5rem);align-items:center;padding-block:clamp(2rem,5vw,4rem) clamp(2rem,4vw,3rem)}
-.hello{display:inline-block;font-family:var(--hand);font-size:1.55rem;line-height:1.2;color:var(--blue);transform:rotate(-1.5deg);margin:0 0 .6rem}
-.hero h1{font-size:clamp(2.45rem,3.6vw + 1.2rem,4.5rem);margin-bottom:1.2rem}
-.lead{font-size:1.2rem;max-width:34rem}
-mark{background:linear-gradient(104deg,transparent .5%,var(--marker) 2%,var(--marker) 97%,transparent 99.5%);background-size:100% 64%;background-position:0 88%;background-repeat:no-repeat;color:inherit;padding:0 .2em;margin:0 -.2em}
-.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.6rem 0 1rem}
-
-/* Light box with X-ray */
-.lightbox{margin:0 auto;width:100%;max-width:440px;background:#C5D0DD;padding:14px;border-radius:10px;box-shadow:inset 0 0 0 2px #AAB8C9,0 10px 24px rgba(16,27,53,.18);transform:rotate(1.4deg);position:relative}
-.lightbox::before,.lightbox::after{content:"";position:absolute;top:4px;width:46px;height:12px;background:#8E9BAD;border-radius:2px;box-shadow:inset 0 -2px 0 rgba(0,0,0,.18)}
-.lightbox::before{left:26%}
-.lightbox::after{right:26%}
-.lightbox svg{display:block;width:100%;height:auto;border-radius:3px}
-
-/* Contact rail */
-.rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
-.rail>div{padding:1rem 1.25rem;border-left:1.5px solid var(--rule)}
-.rail>div:first-child{border-left:0;padding-left:0}
-.rail dt{font-size:.9rem;color:var(--ink-soft)}
-.rail dd{margin:.1rem 0 0;font-weight:600;overflow-wrap:anywhere}
-.rail a{text-decoration-color:var(--blue);text-underline-offset:3px;text-decoration-thickness:2px}
-
-/* Sections */
+/* Clinic sections */
 .block{padding-block:clamp(3rem,6vw,5.5rem)}
-.block h2{font-size:clamp(1.9rem,2.2vw + 1.2rem,3rem);margin-bottom:1rem}
+.block h2{font-size:clamp(2.5rem,4.1vw,4.9rem);margin-bottom:1.6rem;line-height:1.02}
 .split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.7fr);gap:clamp(1.5rem,5vw,5rem);align-items:start}
 .note{font-family:var(--hand);font-size:1.35rem;line-height:1.35;color:var(--blue);margin-top:1.2rem;max-width:20rem;transform:rotate(-1deg)}
 .muted{color:var(--ink-soft)}
 
 /* Where does it hurt */
 .rows{border-top:1.5px solid var(--ink)}
-.row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr) auto;gap:1.25rem;align-items:baseline;padding:1.15rem .6rem;border-bottom:1px solid var(--rule);text-decoration:none;transition:background .15s}
-.row h3{font-size:1.4rem}
-.row p{margin:0;color:var(--ink-soft)}
-.row .ask{font-size:.92rem;font-weight:600;color:var(--blue);white-space:nowrap;text-decoration:underline;text-underline-offset:3px;text-decoration-color:transparent;transition:text-decoration-color .15s}
+.row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr) auto;gap:1.25rem;align-items:baseline;padding:1.7rem .6rem;border-bottom:1px solid var(--rule);text-decoration:none;transition:background .15s}
+.row h3{font-size:1.65rem}
+.row p{font-size:15px;margin:0;color:var(--ink-soft)}
+.row .ask{font-size:.8rem;font-weight:600;color:var(--blue);white-space:nowrap;text-decoration:underline;text-underline-offset:3px;text-decoration-color:transparent;transition:text-decoration-color .15s}
 .row:hover,.row:focus-visible{background:var(--wash)}
 .row:hover .ask,.row:focus-visible .ask{text-decoration-color:var(--blue)}
 
@@ -138,21 +186,21 @@ mark{background:linear-gradient(104deg,transparent .5%,var(--marker) 2%,var(--ma
 .steps li::before{content:counter(s);position:absolute;top:0;left:0;width:3.1rem;height:3.1rem;display:grid;place-items:center;padding-top:.15rem;font-family:var(--hand);font-size:1.7rem;line-height:1;color:var(--blue);border:2.5px solid var(--blue);border-radius:55% 45% 50% 50% / 50% 56% 44% 50%;background:var(--paper)}
 .steps li::after{content:"";position:absolute;top:1.55rem;left:3.7rem;right:-.7rem;border-top:2.5px dotted var(--blue);opacity:.45}
 .steps li:last-child::after{display:none}
-.steps h3{font-size:1.3rem;margin-bottom:.4rem}
+.steps h3{font-size:1.72rem;font-weight:600;margin-bottom:.4rem}
 .steps p{margin:0;color:var(--ink-soft)}
-.bring{font-family:var(--hand);font-size:1.35rem;color:var(--blue);margin:2rem 0 0}
+.bring{border-top:1px solid var(--rule);padding-top:1.6rem;font-size:1rem;color:var(--blue);margin:2rem 0 0}
 
 /* Doctor */
 .doctor{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.7fr);gap:clamp(1.5rem,5vw,5rem);align-items:center}
-.stamp{display:inline-block;justify-self:center;color:var(--blue);border:3px double var(--blue);border-radius:.5rem;padding:1.1rem 1.5rem;text-align:center;line-height:1.35;font-weight:600;transform:rotate(-4deg);filter:url(#rough);opacity:.92}
-.stamp strong{display:block;font-size:1.4rem;font-weight:700}
-.stamp span{display:block}
+.stamp{color:var(--paper);background:var(--ink);text-align:center;padding:52px 14px;outline:1px solid #bca57988;outline-offset:-10px}
+.stamp strong{font:500 clamp(30px,2.8vw,50px) var(--serif)}
+.stamp span{display:block;font-size:13px;letter-spacing:.08em;color:#decaa5}
 .doctor p{max-width:38rem}
 
 /* Visit and contact */
 .contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:start}
-.slip{background:#fff;border:2px dashed var(--ink-soft);border-radius:.3rem;padding:1.4rem 1.4rem 1.6rem;transform:rotate(-.5deg)}
-.slip h3{font-size:1.35rem;margin-bottom:.5rem}
+.slip{border-top:1px solid #b8a072;padding:1.6rem 0}
+.slip h3{font-size:1.7rem;font-weight:600;margin-bottom:.5rem}
 .times{width:100%;border-collapse:collapse;margin-bottom:1.2rem}
 .times th,.times td{text-align:left;padding:.55rem 0;border-bottom:1px solid var(--rule);font-weight:500;vertical-align:top}
 .times td{text-align:right}
@@ -162,8 +210,8 @@ mark{background:linear-gradient(104deg,transparent .5%,var(--marker) 2%,var(--ma
 .map{display:block;width:100%;height:auto;margin:.4rem 0 1rem}
 .field{display:block;margin-bottom:1.1rem}
 .field>span{display:block;font-size:.92rem;color:var(--ink-soft);margin-bottom:.1rem}
-input,select,textarea{width:100%;font:inherit;color:var(--ink);background:transparent;border:0;border-bottom:2px solid var(--ink);border-radius:0;padding:.55rem .1rem;min-height:2.9rem}
-textarea{min-height:7.6rem;line-height:1.9rem;padding-top:.05rem;resize:vertical;background-image:repeating-linear-gradient(transparent,transparent calc(1.9rem - 1px),var(--rule) calc(1.9rem - 1px),var(--rule) 1.9rem);background-attachment:local}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:transparent;border:0;border-bottom:1px solid #a79e88;border-radius:0;padding:.55rem .1rem;min-height:2.9rem}
+textarea{min-height:7rem;resize:vertical}
 input:focus,select:focus,textarea:focus{border-bottom-color:var(--blue);background-color:#fff}
 .sent{margin:1rem 0 0;padding:1rem 1.2rem;border-left:5px solid var(--green);background:var(--wash)}
 .sent small{display:block;margin-top:.3rem;color:var(--ink-soft)}
@@ -206,11 +254,6 @@ input:focus,select:focus,textarea:focus{border-bottom-color:var(--blue);backgrou
 
 /* Responsive */
 @media (max-width:900px){
-  .hero{grid-template-columns:1fr}
-  .lightbox{max-width:360px}
-  .rail{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .rail>div:nth-child(3){border-left:0;padding-left:0}
-  .rail>div:nth-child(n+3){border-top:1.5px solid var(--rule)}
   .split,.doctor,.contact{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr;row-gap:2.2rem}
   .steps li:nth-child(2)::after{display:none}
@@ -220,11 +263,6 @@ input:focus,select:focus,textarea:focus{border-bottom-color:var(--blue);backgrou
   .dock{display:grid}
   .chat-fab{bottom:4.7rem}
   .chat{bottom:8.4rem}
-  .brand small,.lh-contact .status{display:none}
-  .brand strong{font-size:1.05rem}
-  .lh-phone{font-size:1.05rem}
-  .nav{gap:1.2rem;font-size:.92rem}
-  .row{grid-template-columns:1fr;gap:.3rem}
   .row .ask{margin-top:.3rem}
 }
 @media (max-width:540px){
@@ -232,11 +270,45 @@ input:focus,select:focus,textarea:focus{border-bottom-color:var(--blue);backgrou
   .steps li{padding:0 0 0 4.4rem;min-height:3.2rem}
   .steps li::after{display:none}
   .actions .btn{flex:1 1 100%}
-  .rail dd{font-size:.95rem}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *{transition:none!important}
+}
+
+.block h2,.row h3{letter-spacing:-.045em;font-weight:500}
+.steps li::before{border:1px solid #bfaa81;border-radius:50%;font:italic 500 26px var(--serif);color:var(--brass)}
+.steps li::after{border-top:1px solid}
+.btn{border-radius:3px}
+.chat-fab{font-size:0;gap:0;padding:14px;right:1vw;bottom:14px;border:1px solid #baa77e;background:var(--paper);color:var(--ink)}
+.chat-fab:hover{color:white}
+@media(min-width:761px){.paging{padding-right:35px}}
+@media(max-width:760px){.chat-fab{bottom:4.6rem}body:has(.showcase.in-view) .chat-fab{visibility:hidden}}
+.approach{background:var(--ink);color:white;padding-block:clamp(72px,12vw,180px)}
+.approach .eyebrow{color:#dfc898}
+.approach h2{font:500 clamp(32px,5vw,86px) var(--serif);letter-spacing:-.035em;max-width:23em;line-height:1.14}
+.approach span{display:block}
+.approach span:last-child{font-style:italic}
+@media(prefers-reduced-motion:no-preference){
+  .model button{
+    transform:rotate(calc(-24deg * var(--travel,0))) scale(calc(1 + .38 * var(--travel,0)));
+  }
+  .model figcaption{opacity:calc(1 - 3 * var(--travel,0))}
+  .copy{transform:translateY(calc(-60px * var(--travel,0)))}
+  .approach span{
+    background:linear-gradient(100deg,white 42%,#7da49f 55%) var(--sweep,0%) 0 / 250% 100%;
+    background-clip:text;
+    color:transparent;
+  }
+  .arriving{opacity:0;translate:0 42px}
+  .arrived{animation:rise .72s cubic-bezier(.2,.7,.2,1) var(--delay,0ms) backwards}
+  @keyframes rise{from{opacity:0;translate:0 42px}}
+  @media(min-width:901px){
+    .split>div:first-child{position:sticky;top:12vh}
+  }
+}
+@media(forced-colors:active){
+  .approach span{color:CanvasText;background:none}
 }
 </style>
 </head>
@@ -247,127 +319,70 @@ input:focus,select:focus,textarea:focus{border-bottom-color:var(--blue);backgrou
 
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="letterhead">
-  <div class="wrap lh-grid">
-    <a class="brand" href="#top" aria-label="Kshema Bone and Joint Clinic, home">
-      <svg class="bone" viewBox="0 0 44 44" aria-hidden="true">
-        <line x1="14" y1="30" x2="30" y2="14" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
-        <g fill="currentColor"><circle cx="32.5" cy="17.5" r="4.6"/><circle cx="26.5" cy="11.5" r="4.6"/><circle cx="11.5" cy="26.5" r="4.6"/><circle cx="17.5" cy="32.5" r="4.6"/></g>
-      </svg>
-      <span><strong>Kshema Bone &amp; Joint Clinic</strong><small>Orthopaedic and fracture care</small></span>
-    </a>
-    <div class="lh-contact">
-      <a class="lh-phone" href="tel:+919876543210">+91 98765 43210</a>
-      <p class="status" data-open-status>Clinic hours below</p>
-    </div>
+<header class="letterhead" id="top">
+  <div class="bar wrap">
+    <a class="brand" href="#top"><span class="monogram" aria-hidden="true">K</span><span><strong>Kshema</strong><small>Bone &amp; Joint Clinic</small></span></a>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="#where-it-hurts">Specialties</a>
+      <a href="#first-visit">First visit</a>
+      <a href="#doctor">Our doctor</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="phone" href="tel:+919876543210">+91 98765 43210</a>
+    <a class="book" href="#contact">Book a visit <span aria-hidden="true">&#8599;</span></a>
+    <button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
   </div>
-  <nav class="wrap nav" aria-label="Sections">
-    <a href="#where-it-hurts">Where it hurts</a>
-    <a href="#first-visit">Your first visit</a>
-    <a href="#doctor">The doctor</a>
-    <a href="#contact">Visit and contact</a>
-  </nav>
 </header>
-
 <main id="main">
-  <section class="hero wrap" id="top">
-    <div>
-      <p class="hello"><span lang="hi">नमस्ते!</span> Tell us what hurts.</p>
-      <h1>Bone and joint pain, looked at carefully.</h1>
-      <p class="lead">Kshema is a small orthopaedic clinic for knees, backs, shoulders, fractures and children's bones. Call, message on WhatsApp or walk in. <mark>A real person answers.</mark></p>
-      <div class="actions">
-        <a class="btn btn-blue" href="tel:+919876543210">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          Call the clinic
-        </a>
-        <a class="btn btn-green" href="https://wa.me/919876543210?text=Hello%2C%20I%20would%20like%20to%20book%20a%20visit." target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-          Message on WhatsApp
-        </a>
+  <section class="showcase" aria-label="Orthopaedic specialties">
+    <div class="stage wrap">
+      <div class="copy">
+        <div aria-live="polite">
+          <p class="eyebrow">Orthopaedics &amp; fracture care</p>
+          <h1>Move with <em>confidence</em></h1>
+          <p class="intro">Knee pain on the stairs or a stiff joint after a walk? We’ll examine your knee and plan your next steps together.</p>
+        </div>
+        <div class="options">
+          <a class="book" href="https://wa.me/919876543210?text=Hello%2C%20can%20I%20book%20a%20knee%20consultation%3F" target="_blank" rel="noopener">Book a visit <span aria-hidden="true">&#8599;</span></a>
+          <a href="#where-it-hurts">All specialties <span aria-hidden="true">&#8595;</span></a>
+        </div>
       </div>
-      <p class="status" data-open-status>Clinic hours below</p>
+      <figure class="model">
+        <button aria-label="Zoom illustration" aria-pressed="false"><img src="knee.webp" alt="Knee joint" fetchpriority="high"></button>
+        <figcaption>Knee joint</figcaption>
+      </figure>
     </div>
-
-    <figure class="lightbox">
-      <svg viewBox="0 0 460 540" role="img" aria-labelledby="xt xd">
-        <title id="xt">Knee X-ray on a light box</title>
-        <desc id="xd">A knee X-ray with a yellow marker circled around the gap between the thigh bone and shin bone, and a handwritten note: we'll point at your X-ray and explain it.</desc>
-        <defs>
-          <radialGradient id="glow" cx="50%" cy="46%" r="72%">
-            <stop offset="0" stop-color="#25407A"/><stop offset=".55" stop-color="#112046"/><stop offset="1" stop-color="#091226"/>
-          </radialGradient>
-          <linearGradient id="boneG" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stop-color="#8FAACB"/><stop offset=".5" stop-color="#E6F1FC"/><stop offset="1" stop-color="#8FAACB"/>
-          </linearGradient>
-          <filter id="organic" x="-5%" y="-5%" width="110%" height="110%">
-            <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="8" result="n"/>
-            <feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"/>
-            <feGaussianBlur in="d" stdDeviation="0.7"/>
-          </filter>
-          <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
-          <filter id="grain" x="0" y="0" width="100%" height="100%">
-            <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3"/>
-            <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  .9 0 0 0 -.38"/>
-          </filter>
-        </defs>
-
-        <rect width="460" height="540" fill="url(#glow)"/>
-
-        <g transform="translate(70 0)">
-          <path d="M95 -10 C104 120 44 190 54 310 C58 390 92 430 100 550 L340 550 C352 430 370 390 362 310 C366 190 300 120 306 -10 Z" fill="#3E5A96" opacity=".4" filter="url(#soft)"/>
-          <g filter="url(#organic)">
-            <!-- femur -->
-            <path d="M152 -10 L156 130 C158 170 122 190 108 222 C96 250 112 276 146 278 C172 280 186 262 200 250 C214 262 228 280 254 278 C288 276 304 250 292 222 C278 190 242 170 244 130 L248 -10 Z" fill="url(#boneG)" fill-opacity=".62" stroke="#E1EEFB" stroke-width="3.2"/>
-            <path d="M176 -10 C178 40 180 90 186 128 L214 128 C220 90 222 40 224 -10 Z" fill="#12244A" opacity=".3" filter="url(#soft)"/>
-            <!-- tibia -->
-            <path d="M104 306 C130 298 168 302 186 302 L193 285 L199 299 L201 299 L207 285 L214 302 C232 302 272 298 298 306 C306 330 300 350 286 372 C268 400 262 440 260 550 L146 550 C144 440 136 400 114 372 C100 350 98 330 104 306 Z" fill="url(#boneG)" fill-opacity=".62" stroke="#E1EEFB" stroke-width="3.2"/>
-            <path d="M180 424 C182 470 180 510 180 550 L222 550 C222 510 220 470 222 424 Z" fill="#12244A" opacity=".3" filter="url(#soft)"/>
-            <!-- fibula -->
-            <path d="M312 338 C326 326 346 332 348 352 L352 550 L316 550 L316 410 C312 380 308 360 312 338 Z" fill="url(#boneG)" fill-opacity=".5" stroke="#E1EEFB" stroke-width="2.6"/>
-            <!-- patella -->
-            <ellipse cx="200" cy="205" rx="38" ry="31" fill="url(#boneG)" fill-opacity=".28" stroke="#CFE2F4" stroke-width="2.2" stroke-opacity=".75"/>
-            <!-- trabecular texture -->
-            <g fill="none" stroke="#C3D9F0" stroke-opacity=".28" stroke-width="1.3" stroke-linecap="round">
-              <path d="M128 234 C150 244 170 240 186 258"/><path d="M272 234 C250 244 230 240 214 258"/>
-              <path d="M146 196 C166 212 188 210 198 232"/><path d="M254 196 C234 212 212 210 202 232"/>
-              <path d="M118 322 C150 334 180 326 200 342"/><path d="M282 322 C250 334 220 326 200 342"/>
-              <path d="M168 360 C188 380 188 402 186 432"/><path d="M232 360 C214 380 214 402 216 432"/>
-            </g>
-          </g>
-        </g>
-
-        <rect width="460" height="540" filter="url(#grain)" opacity=".2"/>
-
-        <text x="26" y="54" font-family="Public Sans, sans-serif" font-weight="700" font-size="30" fill="#EAF3FF" opacity=".92">R</text>
-        <text x="26" y="520" font-family="Public Sans, sans-serif" font-size="12" fill="#8FA8C9">knee, front view</text>
-
-        <!-- doctor's marker -->
-        <path d="M168 292 C166 262 230 250 322 258 C392 264 388 318 300 326 C220 332 158 322 168 290 C172 270 210 256 262 254" fill="none" stroke="#FFE066" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <g font-family="Kalam, 'Segoe Print', cursive" font-size="22" fill="#FFE066">
-          <text x="22" y="112">we'll point at</text>
-          <text x="22" y="140">your X-ray and</text>
-          <text x="22" y="168">explain it</text>
-        </g>
-        <path d="M60 182 C66 222 104 252 160 272 M142 256 L161 272 L139 281" fill="none" stroke="#FFE066" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </figure>
+    <div class="controls wrap">
+      <div class="topics">
+        <button aria-pressed="true">Knee</button>
+        <button aria-pressed="false">Shoulder</button>
+        <button aria-pressed="false">Spine</button>
+        <button aria-pressed="false">Wrist</button>
+      </div>
+      <div class="paging">
+        <output>01 / 04</output>
+        <button aria-label="Previous specialty">&#8592;</button>
+        <button aria-label="Next specialty">&#8594;</button>
+      </div>
+    </div>
   </section>
 
-  <div class="wrap">
-    <dl class="rail" aria-label="Contact details">
-      <div><dt>Phone</dt><dd><a href="tel:+919876543210">+91 98765 43210</a></dd></div>
-      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/919876543210?text=Hello%2C%20I%20would%20like%20to%20book%20a%20visit." target="_blank" rel="noopener">Start a chat</a></dd></div>
-      <div><dt>Email</dt><dd><a href="mailto:hello@kshema-clinic.example">hello@kshema-clinic.example</a></dd></div>
-      <div><dt>Clinic</dt><dd><a href="#contact">Shop 4, Lotus Arcade, Station Road</a></dd></div>
-    </dl>
-  </div>
+  <section class="approach" aria-labelledby="h-approach">
+    <div class="wrap">
+      <p class="eyebrow">Our approach</p>
+      <h2 id="h-approach">
+        <span>We start with what hurts</span>
+        <span>and what you’d like to do again.</span>
+        <span>Then we make a plan together.</span>
+      </h2>
+    </div>
+  </section>
 
   <section class="block wrap" id="where-it-hurts" aria-labelledby="h-hurts">
     <div class="split">
       <div>
         <h2 id="h-hurts">Where does it hurt?</h2>
         <p class="muted">Pick the part that is troubling you. A message opens on WhatsApp, ready to send.</p>
-        <p class="note">not sure which one is yours? just call, we'll sort it out together</p>
       </div>
       <div class="rows">
         <a class="row" href="https://wa.me/919876543210?text=Hello%2C%20I%20have%20neck%20or%20shoulder%20pain.%20Can%20I%20book%20a%20visit%3F" target="_blank" rel="noopener">
@@ -423,7 +438,7 @@ input:focus,select:focus,textarea:focus{border-bottom-color:var(--blue);backgrou
         <li><h3>Scans, only if needed</h3><p>An X-ray or other test is advised when it will change the plan, not as routine.</p></li>
         <li><h3>A plan in plain words</h3><p>We explain what we found and what the options are, and write the plan down for you.</p></li>
       </ol>
-      <p class="bring">please bring old reports, X-rays and the medicines you take</p>
+      <p class="bring">Please bring your previous reports, X-rays and current medicines.</p>
     </section>
   </div>
 
@@ -458,9 +473,9 @@ input:focus,select:focus,textarea:focus{border-bottom-color:var(--blue);backgrou
 
           <svg class="map" viewBox="0 0 440 280" role="img" aria-label="Hand-drawn sketch map. The clinic is in Lotus Arcade on Station Road, near the bus stop.">
             <defs>
-              <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="7" stroke="#2236A8" stroke-opacity=".3" stroke-width="1.6"/></pattern>
+              <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="7" stroke="#30534d" stroke-opacity=".3" stroke-width="1.6"/></pattern>
             </defs>
-            <g fill="none" stroke="#2236A8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <g fill="none" stroke="#30534d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
               <path d="M0 36 H440" stroke-width="10" stroke-dasharray="2 10" stroke-opacity=".6"/>
               <path d="M0 31 H440 M0 41 H440" stroke-width="2"/>
               <path d="M0 150 C80 146 160 154 440 148"/>
@@ -472,9 +487,9 @@ input:focus,select:focus,textarea:focus{border-bottom-color:var(--blue);backgrou
               <rect x="20" y="200" width="70" height="66" rx="6" fill="url(#hatch)"/>
               <rect x="346" y="200" width="76" height="66" rx="6" fill="url(#hatch)"/>
             </g>
-            <path d="M130 214 C150 200 262 200 280 216 C292 232 272 258 204 260 C146 262 122 238 130 214 Z" fill="#FFE066"/>
-            <rect x="118" y="200" width="170" height="66" rx="6" fill="none" stroke="#2236A8" stroke-width="2.4"/>
-            <g font-family="Kalam, 'Segoe Print', cursive" fill="#2236A8" text-anchor="middle">
+            <path d="M130 214 C150 200 262 200 280 216 C292 232 272 258 204 260 C146 262 122 238 130 214 Z" fill="#e5d4ae"/>
+            <rect x="118" y="200" width="170" height="66" rx="6" fill="none" stroke="#30534d" stroke-width="2.4"/>
+            <g font-family="Georgia, serif" fill="#30534d" text-anchor="middle">
               <text x="203" y="244" font-size="20" font-weight="700">Kshema Clinic</text>
               <text x="203" y="222" font-size="14">Lotus Arcade</text>
               <text x="226" y="172" font-size="17">Station Road</text>
@@ -550,6 +565,110 @@ input:focus,select:focus,textarea:focus{border-bottom-color:var(--blue);backgrou
 
 <script>
 (function () {
+  const showcase = document.querySelector(".showcase");
+  new IntersectionObserver(([entry]) => {
+    showcase.classList.toggle("in-view", entry.isIntersecting);
+  }).observe(showcase);
+
+  const motion = matchMedia('(prefers-reduced-motion: no-preference)');
+  const lines = document.querySelectorAll('.approach span');
+  const reveals = document.querySelectorAll(
+    '.split > div:first-child, .row, #h-visit, .steps li, .bring, .doctor > div, .contact > div'
+  );
+  const entrance = new IntersectionObserver(entries => {
+    let order = 0;
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      const element = entry.target;
+      element.style.setProperty('--delay', Math.min(order++, 4) * 85 + 'ms');
+      element.classList.replace('arriving', 'arrived');
+      entrance.unobserve(element);
+    }
+  });
+  const clamp = value => Math.max(0, Math.min(1, value));
+  let scrollFrame;
+  function paintScroll() {
+    scrollFrame = null;
+    const hero = showcase.getBoundingClientRect();
+    const positions = Array.from(lines, line => line.getBoundingClientRect().top);
+    showcase.style.setProperty('--travel', clamp((showcase.offsetTop - hero.top) / hero.height));
+    lines.forEach((line, index) => {
+      const progress = clamp((innerHeight * .9 - positions[index]) / (innerHeight * .35));
+      line.style.setProperty('--sweep', (1 - progress) * 100 + '%');
+    });
+  }
+  function scheduleScroll() {
+    if (!scrollFrame) scrollFrame = requestAnimationFrame(paintScroll);
+  }
+  function configureMotion() {
+    entrance.disconnect();
+    for (const element of reveals) {
+      element.classList.remove('arriving', 'arrived');
+      if (motion.matches && element.getBoundingClientRect().top >= innerHeight) {
+        element.classList.add('arriving');
+        entrance.observe(element);
+      }
+    }
+    if (motion.matches) {
+      paintScroll();
+      window.addEventListener('scroll', scheduleScroll, { passive: true });
+      window.addEventListener('resize', scheduleScroll);
+    } else {
+      window.removeEventListener('scroll', scheduleScroll);
+      window.removeEventListener('resize', scheduleScroll);
+      cancelAnimationFrame(scrollFrame);
+      scrollFrame = null;
+    }
+  }
+  motion.addEventListener('change', configureMotion);
+  configureMotion();
+
+  const menu = document.querySelector('.menu');
+  const links = document.querySelector('.links');
+  function toggleMenu(open) {
+    links.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', open);
+    menu.textContent = open ? 'Close' : 'Menu';
+  }
+  menu.onclick = () => toggleMenu(!links.classList.contains('open'));
+  links.onclick = () => toggleMenu(false);
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') toggleMenu(false);
+  });
+
+  const topics = [...document.querySelectorAll('.topics button')];
+  const model = document.querySelector('.model button');
+  const image = model.querySelector('img');
+  const heading = document.querySelector('h1');
+  const intro = document.querySelector('.intro');
+  const slides = [
+    ['Move with', 'confidence', intro.textContent, 'Knee joint'],
+    ['Reach with', 'ease', 'If lifting your arm or reaching behind you hurts, we’ll check how your shoulder moves and discuss your options.', 'Shoulder joint'],
+    ['Care for', 'your back', 'Tell us when your back hurts and how it affects your day. We’ll look at your movement and explain what we find.', 'Lumbar spine'],
+    ['Everyday', 'movement', 'Wrist pain can make writing or carrying a bag difficult. We’ll check your grip and movement and discuss what comes next.', 'Wrist and hand']
+  ];
+  let current = 0;
+  function showSlide(index) {
+    current = (index + slides.length) % slides.length;
+    const [title, emphasis, description, label] = slides[current];
+    const part = topics[current].textContent.toLowerCase();
+    topics.forEach((button, i) => button.setAttribute('aria-pressed', i === current));
+    heading.firstChild.textContent = title + ' ';
+    heading.querySelector('em').textContent = emphasis;
+    intro.textContent = description;
+    image.src = part + '.webp';
+    image.alt = label;
+    document.querySelector('.model figcaption').textContent = label;
+    model.setAttribute('aria-pressed', false);
+    document.querySelector('.paging output').textContent = '0' + (current + 1) + ' / 04';
+    document.querySelector('.options .book').href = 'https://wa.me/919876543210?text=' +
+      encodeURIComponent('Hello, can I book a ' + part + ' consultation?');
+  }
+  topics.forEach((button, i) => button.onclick = () => showSlide(i));
+  document.querySelector('.paging button').onclick = () => showSlide(current - 1);
+  document.querySelector('.paging button:last-child').onclick = () => showSlide(current + 1);
+  model.onclick = () => model.setAttribute('aria-pressed', model.getAttribute('aria-pressed') !== 'true');
+
   var SLOTS = [[600, 810], [1020, 1200]]; /* 10:00-13:30 and 17:00-20:00, Mon to Sat */
   var DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   var FULL = { Mon: 'Monday', Tue: 'Tuesday', Wed: 'Wednesday', Thu: 'Thursday', Fri: 'Friday', Sat: 'Saturday' };
