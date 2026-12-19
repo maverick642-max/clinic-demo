@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kshema Bone &amp; Joint Clinic | Orthopaedic and fracture care</title>
+<meta name="description" content="Orthopaedic clinic for knee, back, shoulder and joint pain, fractures, sports injuries and children's bone care. Call, message on WhatsApp or walk in. Sample website design.">
+<meta name="theme-color" content="#FAFBFD">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kshema Bone &amp; Joint Clinic">
+<meta property="og:description" content="Bone and joint pain, looked at carefully. Call, WhatsApp or walk in.">
+<script>document.documentElement.className += ' js';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Public+Sans:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+
+<!-- Structured data for Google. Replace every value with the clinic's real details. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "Kshema Bone & Joint Clinic",
+  "medicalSpecialty": "Orthopedic",
+  "telephone": "+91 98765 43210",
+  "email": "hello@kshema-clinic.example",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Shop 4, Lotus Arcade, Station Road",
+    "addressLocality": "Sample City",
+    "postalCode": "000000",
+    "addressCountry": "IN"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "13:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "17:00", "closes": "20:00" }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --paper:#FAFBFD;
+  --wash:#EEF3F9;
+  --ink:#101B35;
+  --ink-soft:#46506B;
+  --rule:#C9D2E0;
+  --blue:#2236A8;
+  --blue-dark:#182A87;
+  --marker:#FFE066;
+  --green:#11875A;
+  --green-dark:#0C6B46;
+  --serif:'Young Serif',Georgia,'Times New Roman',serif;
+  --sans:'Public Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --hand:'Kalam','Segoe Print','Bradley Hand',cursive;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0 0 1rem}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:0}
+
+/* Letterhead */
+.letterhead{border-bottom:3px solid var(--blue);background:var(--paper)}
+.lh-grid{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1rem .7rem}
+.brand{display:flex;gap:.75rem;align-items:center;text-decoration:none}
+.bone{width:44px;height:44px;flex:none;color:var(--blue)}
+.brand strong{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(1.15rem,1vw + 1rem,1.7rem);line-height:1.1}
+.brand small{display:block;color:var(--ink-soft);font-size:.9rem}
+.lh-contact{display:flex;flex-direction:column;align-items:flex-end;gap:.1rem;text-align:right}
+.lh-phone{font-family:var(--serif);font-size:1.5rem;line-height:1.1;color:var(--blue);text-decoration:none;white-space:nowrap}
+.status{display:inline-flex;align-items:center;gap:.45rem;font-size:.9rem;color:var(--ink-soft);margin:0}
+.status::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--ink-soft);flex:none}
+.status[data-state="open"]{color:var(--green-dark);font-weight:600}
+.status[data-state="open"]::before{background:var(--green)}
+.nav{display:flex;gap:1.6rem;padding-block:.2rem .6rem;overflow-x:auto;font-weight:500;font-size:.98rem}
+.nav a{text-decoration:none;padding:.4rem 0;border-bottom:2px solid transparent;white-space:nowrap}
+.nav a:hover{border-bottom-color:var(--blue)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3rem;padding:.65rem 1.3rem;border-radius:.4rem;border:2px solid var(--blue);font:600 1rem var(--sans);text-decoration:none;cursor:pointer}
+.btn svg{width:1.2rem;height:1.2rem;flex:none}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-dark);border-color:var(--blue-dark)}
+.btn-green{background:var(--green);border-color:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-dark);border-color:var(--green-dark)}
+.btn-line{background:transparent;color:var(--blue)}
+.btn-line:hover{background:var(--wash)}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(1.5rem,4vw,4.5rem);align-items:center;padding-block:clamp(2rem,5vw,4rem) clamp(2rem,4vw,3rem)}
+.hello{display:inline-block;font-family:var(--hand);font-size:1.55rem;line-height:1.2;color:var(--blue);transform:rotate(-1.5deg);margin:0 0 .6rem}
+.hero h1{font-size:clamp(2.45rem,3.6vw + 1.2rem,4.5rem);margin-bottom:1.2rem}
+.lead{font-size:1.2rem;max-width:34rem}
+mark{background:linear-gradient(104deg,transparent .5%,var(--marker) 2%,var(--marker) 97%,transparent 99.5%);background-size:100% 64%;background-position:0 88%;background-repeat:no-repeat;color:inherit;padding:0 .2em;margin:0 -.2em}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.6rem 0 1rem}
+
+/* Light box with X-ray */
+.lightbox{margin:0 auto;width:100%;max-width:440px;background:#C5D0DD;padding:14px;border-radius:10px;box-shadow:inset 0 0 0 2px #AAB8C9,0 10px 24px rgba(16,27,53,.18);transform:rotate(1.4deg);position:relative}
+.lightbox::before,.lightbox::after{content:"";position:absolute;top:4px;width:46px;height:12px;background:#8E9BAD;border-radius:2px;box-shadow:inset 0 -2px 0 rgba(0,0,0,.18)}
+.lightbox::before{left:26%}
+.lightbox::after{right:26%}
+.lightbox svg{display:block;width:100%;height:auto;border-radius:3px}
+
+/* Contact rail */
+.rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.rail>div{padding:1rem 1.25rem;border-left:1.5px solid var(--rule)}
+.rail>div:first-child{border-left:0;padding-left:0}
+.rail dt{font-size:.9rem;color:var(--ink-soft)}
+.rail dd{margin:.1rem 0 0;font-weight:600;overflow-wrap:anywhere}
+.rail a{text-decoration-color:var(--blue);text-underline-offset:3px;text-decoration-thickness:2px}
+
+/* Sections */
+.block{padding-block:clamp(3rem,6vw,5.5rem)}
+.block h2{font-size:clamp(1.9rem,2.2vw + 1.2rem,3rem);margin-bottom:1rem}
+.split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.7fr);gap:clamp(1.5rem,5vw,5rem);align-items:start}
+.note{font-family:var(--hand);font-size:1.35rem;line-height:1.35;color:var(--blue);margin-top:1.2rem;max-width:20rem;transform:rotate(-1deg)}
+.muted{color:var(--ink-soft)}
+
+/* Where does it hurt */
+.rows{border-top:1.5px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr) auto;gap:1.25rem;align-items:baseline;padding:1.15rem .6rem;border-bottom:1px solid var(--rule);text-decoration:none;transition:background .15s}
+.row h3{font-size:1.4rem}
+.row p{margin:0;color:var(--ink-soft)}
+.row .ask{font-size:.92rem;font-weight:600;color:var(--blue);white-space:nowrap;text-decoration:underline;text-underline-offset:3px;text-decoration-color:transparent;transition:text-decoration-color .15s}
+.row:hover,.row:focus-visible{background:var(--wash)}
+.row:hover .ask,.row:focus-visible .ask{text-decoration-color:var(--blue)}
+
+/* First visit */
+.visit-band{background:var(--wash);border-block:1.5px solid var(--rule)}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.75rem;padding:0;margin:2.25rem 0 0}
+.steps li{counter-increment:s;position:relative;padding-top:4.1rem}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:3.1rem;height:3.1rem;display:grid;place-items:center;padding-top:.15rem;font-family:var(--hand);font-size:1.7rem;line-height:1;color:var(--blue);border:2.5px solid var(--blue);border-radius:55% 45% 50% 50% / 50% 56% 44% 50%;background:var(--paper)}
+.steps li::after{content:"";position:absolute;top:1.55rem;left:3.7rem;right:-.7rem;border-top:2.5px dotted var(--blue);opacity:.45}
+.steps li:last-child::after{display:none}
+.steps h3{font-size:1.3rem;margin-bottom:.4rem}
+.steps p{margin:0;color:var(--ink-soft)}
+.bring{font-family:var(--hand);font-size:1.35rem;color:var(--blue);margin:2rem 0 0}
+
+/* Doctor */
+.doctor{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.7fr);gap:clamp(1.5rem,5vw,5rem);align-items:center}
+.stamp{display:inline-block;justify-self:center;color:var(--blue);border:3px double var(--blue);border-radius:.5rem;padding:1.1rem 1.5rem;text-align:center;line-height:1.35;font-weight:600;transform:rotate(-4deg);filter:url(#rough);opacity:.92}
+.stamp strong{display:block;font-size:1.4rem;font-weight:700}
+.stamp span{display:block}
+.doctor p{max-width:38rem}
+
+/* Visit and contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:start}
+.slip{background:#fff;border:2px dashed var(--ink-soft);border-radius:.3rem;padding:1.4rem 1.4rem 1.6rem;transform:rotate(-.5deg)}
+.slip h3{font-size:1.35rem;margin-bottom:.5rem}
+.times{width:100%;border-collapse:collapse;margin-bottom:1.2rem}
+.times th,.times td{text-align:left;padding:.55rem 0;border-bottom:1px solid var(--rule);font-weight:500;vertical-align:top}
+.times td{text-align:right}
+.times tr.today th span{background:linear-gradient(transparent 55%,var(--marker) 55%)}
+.times tr.today td{font-weight:700}
+.addr{font-style:normal;margin-bottom:1rem}
+.map{display:block;width:100%;height:auto;margin:.4rem 0 1rem}
+.field{display:block;margin-bottom:1.1rem}
+.field>span{display:block;font-size:.92rem;color:var(--ink-soft);margin-bottom:.1rem}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:transparent;border:0;border-bottom:2px solid var(--ink);border-radius:0;padding:.55rem .1rem;min-height:2.9rem}
+textarea{min-height:7.6rem;line-height:1.9rem;padding-top:.05rem;resize:vertical;background-image:repeating-linear-gradient(transparent,transparent calc(1.9rem - 1px),var(--rule) calc(1.9rem - 1px),var(--rule) 1.9rem);background-attachment:local}
+input:focus,select:focus,textarea:focus{border-bottom-color:var(--blue);background-color:#fff}
+.sent{margin:1rem 0 0;padding:1rem 1.2rem;border-left:5px solid var(--green);background:var(--wash)}
+.sent small{display:block;margin-top:.3rem;color:var(--ink-soft)}
+.emergency{margin:1.2rem 0 0;font-size:.95rem;color:var(--ink-soft)}
+
+/* Footer */
+.site{background:var(--ink);color:#DCE4F2;padding-block:2.5rem 2.5rem}
+.site strong{font-family:var(--serif);font-weight:400;font-size:1.4rem;color:#fff}
+.site p{margin:.35rem 0;max-width:62ch}
+.site a{color:#fff}
+.site .fine{color:#A9B6D0;font-size:.9rem}
+
+/* Mobile dock */
+.dock{position:fixed;inset:auto 0 0 0;display:none;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border-top:1.5px solid var(--ink);z-index:30}
+.dock a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;min-height:3.6rem;background:var(--paper);color:var(--blue);font-weight:600;font-size:.85rem;text-decoration:none}
+.dock a.wa{background:var(--green);color:#fff}
+.dock svg{width:1.25rem;height:1.25rem}
+
+/* Chat */
+.chat-fab{position:fixed;right:1rem;bottom:1rem;z-index:40;display:flex;align-items:center;gap:.5rem;border:0;border-radius:2rem;padding:.8rem 1.15rem;background:var(--blue);color:#fff;font:600 1rem var(--sans);cursor:pointer;box-shadow:0 4px 14px rgba(16,27,53,.3)}
+.chat-fab:hover{background:var(--blue-dark)}
+.chat-fab svg{width:1.3rem;height:1.3rem}
+.chat{position:fixed;right:1rem;bottom:4.7rem;z-index:41;width:min(22rem,calc(100vw - 2rem));max-height:min(33rem,calc(100vh - 7rem));display:flex;flex-direction:column;background:#fff;border:2px solid var(--ink);border-radius:.6rem;overflow:hidden;box-shadow:0 14px 34px rgba(16,27,53,.28)}
+.chat[hidden]{display:none}
+.chat header{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.75rem 1rem;background:var(--blue);color:#fff}
+.chat header strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.1rem}
+.chat header span{font-size:.82rem;opacity:.9}
+.chat header button{background:transparent;border:0;color:#fff;font-size:1.6rem;line-height:1;cursor:pointer;padding:.2rem .5rem;min-width:2.5rem;min-height:2.5rem}
+.chat-log{flex:1;overflow-y:auto;padding:.9rem 1rem;display:flex;flex-direction:column;gap:.55rem;min-height:7rem}
+.msg{margin:0;padding:.55rem .8rem;border-radius:.7rem;max-width:88%;font-size:.95rem;line-height:1.45}
+.msg.bot{background:var(--wash);align-self:flex-start;border-bottom-left-radius:.2rem}
+.msg.me{background:var(--blue);color:#fff;align-self:flex-end;border-bottom-right-radius:.2rem}
+.chat-quick{display:flex;flex-wrap:wrap;gap:.4rem;padding:0 1rem .7rem}
+.chat-quick button{font:500 .88rem var(--sans);color:var(--blue);background:#fff;border:1.5px solid var(--blue);border-radius:1.5rem;padding:.4rem .8rem;cursor:pointer;min-height:2.2rem}
+.chat-quick button:hover{background:var(--wash)}
+.chat form{display:flex;gap:.4rem;padding:.7rem 1rem;border-top:1px solid var(--rule)}
+.chat form input{border:1.5px solid var(--rule);border-radius:.4rem;padding:.5rem .7rem;min-height:2.5rem;font-size:.95rem}
+.chat form button{flex:none;border:0;border-radius:.4rem;background:var(--green);color:#fff;font:600 .9rem var(--sans);padding:0 .9rem;cursor:pointer}
+.chat-note{margin:0;padding:0 1rem .8rem;font-size:.78rem;color:var(--ink-soft)}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .lightbox{max-width:360px}
+  .rail{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rail>div:nth-child(3){border-left:0;padding-left:0}
+  .rail>div:nth-child(n+3){border-top:1.5px solid var(--rule)}
+  .split,.doctor,.contact{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr;row-gap:2.2rem}
+  .steps li:nth-child(2)::after{display:none}
+}
+@media (max-width:760px){
+  body{padding-bottom:3.7rem}
+  .dock{display:grid}
+  .chat-fab{bottom:4.7rem}
+  .chat{bottom:8.4rem}
+  .brand small,.lh-contact .status{display:none}
+  .brand strong{font-size:1.05rem}
+  .lh-phone{font-size:1.05rem}
+  .nav{gap:1.2rem;font-size:.92rem}
+  .row{grid-template-columns:1fr;gap:.3rem}
+  .row .ask{margin-top:.3rem}
+}
+@media (max-width:540px){
+  .steps{grid-template-columns:1fr}
+  .steps li{padding:0 0 0 4.4rem;min-height:3.2rem}
+  .steps li::after{display:none}
+  .actions .btn{flex:1 1 100%}
+  .rail dd{font-size:.95rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4"/></filter>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="letterhead">
+  <div class="wrap lh-grid">
+    <a class="brand" href="#top" aria-label="Kshema Bone and Joint Clinic, home">
+      <svg class="bone" viewBox="0 0 44 44" aria-hidden="true">
+        <line x1="14" y1="30" x2="30" y2="14" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+        <g fill="currentColor"><circle cx="32.5" cy="17.5" r="4.6"/><circle cx="26.5" cy="11.5" r="4.6"/><circle cx="11.5" cy="26.5" r="4.6"/><circle cx="17.5" cy="32.5" r="4.6"/></g>
+      </svg>
+      <span><strong>Kshema Bone &amp; Joint Clinic</strong><small>Orthopaedic and fracture care</small></span>
+    </a>
+    <div class="lh-contact">
+      <a class="lh-phone" href="tel:+919876543210">+91 98765 43210</a>
+      <p class="status" data-open-status>Clinic hours below</p>
+    </div>
+  </div>
+  <nav class="wrap nav" aria-label="Sections">
+    <a href="#where-it-hurts">Where it hurts</a>
+    <a href="#first-visit">Your first visit</a>
+    <a href="#doctor">The doctor</a>
+    <a href="#contact">Visit and contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero wrap" id="top">
+    <div>
+      <p class="hello"><span lang="hi">नमस्ते!</span> Tell us what hurts.</p>
+      <h1>Bone and joint pain, looked at carefully.</h1>
+      <p class="lead">Kshema is a small orthopaedic clinic for knees, backs, shoulders, fractures and children's bones. Call, message on WhatsApp or walk in. <mark>A real person answers.</mark></p>
+      <div class="actions">
+        <a class="btn btn-blue" href="tel:+919876543210">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call the clinic
+        </a>
+        <a class="btn btn-green" href="https://wa.me/919876543210?text=Hello%2C%20I%20would%20like%20to%20book%20a%20visit." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          Message on WhatsApp
+        </a>
+      </div>
+      <p class="status" data-open-status>Clinic hours below</p>
+    </div>
+
+    <figure class="lightbox">
+      <svg viewBox="0 0 460 540" role="img" aria-labelledby="xt xd">
+        <title id="xt">Knee X-ray on a light box</title>
+        <desc id="xd">A knee X-ray with a yellow marker circled around the gap between the thigh bone and shin bone, and a handwritten note: we'll point at your X-ray and explain it.</desc>
+        <defs>
+          <radialGradient id="glow" cx="50%" cy="46%" r="72%">
+            <stop offset="0" stop-color="#25407A"/><stop offset=".55" stop-color="#112046"/><stop offset="1" stop-color="#091226"/>
+          </radialGradient>
+          <linearGradient id="boneG" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#8FAACB"/><stop offset=".5" stop-color="#E6F1FC"/><stop offset="1" stop-color="#8FAACB"/>
+          </linearGradient>
+          <filter id="organic" x="-5%" y="-5%" width="110%" height="110%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="8" result="n"/>
+            <feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"/>
+            <feGaussianBlur in="d" stdDeviation="0.7"/>
+          </filter>
+          <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+          <filter id="grain" x="0" y="0" width="100%" height="100%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3"/>
+            <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  .9 0 0 0 -.38"/>
+          </filter>
+        </defs>
+
+        <rect width="460" height="540" fill="url(#glow)"/>
+
+        <g transform="translate(70 0)">
+          <path d="M95 -10 C104 120 44 190 54 310 C58 390 92 430 100 550 L340 550 C352 430 370 390 362 310 C366 190 300 120 306 -10 Z" fill="#3E5A96" opacity=".4" filter="url(#soft)"/>
+          <g filter="url(#organic)">
+            <!-- femur -->
+            <path d="M152 -10 L156 130 C158 170 122 190 108 222 C96 250 112 276 146 278 C172 280 186 262 200 250 C214 262 228 280 254 278 C288 276 304 250 292 222 C278 190 242 170 244 130 L248 -10 Z" fill="url(#boneG)" fill-opacity=".62" stroke="#E1EEFB" stroke-width="3.2"/>
+            <path d="M176 -10 C178 40 180 90 186 128 L214 128 C220 90 222 40 224 -10 Z" fill="#12244A" opacity=".3" filter="url(#soft)"/>
+            <!-- tibia -->
+            <path d="M104 306 C130 298 168 302 186 302 L193 285 L199 299 L201 299 L207 285 L214 302 C232 302 272 298 298 306 C306 330 300 350 286 372 C268 400 262 440 260 550 L146 550 C144 440 136 400 114 372 C100 350 98 330 104 306 Z" fill="url(#boneG)" fill-opacity=".62" stroke="#E1EEFB" stroke-width="3.2"/>
+            <path d="M180 424 C182 470 180 510 180 550 L222 550 C222 510 220 470 222 424 Z" fill="#12244A" opacity=".3" filter="url(#soft)"/>
+            <!-- fibula -->
+            <path d="M312 338 C326 326 346 332 348 352 L352 550 L316 550 L316 410 C312 380 308 360 312 338 Z" fill="url(#boneG)" fill-opacity=".5" stroke="#E1EEFB" stroke-width="2.6"/>
+            <!-- patella -->
+            <ellipse cx="200" cy="205" rx="38" ry="31" fill="url(#boneG)" fill-opacity=".28" stroke="#CFE2F4" stroke-width="2.2" stroke-opacity=".75"/>
+            <!-- trabecular texture -->
+            <g fill="none" stroke="#C3D9F0" stroke-opacity=".28" stroke-width="1.3" stroke-linecap="round">
+              <path d="M128 234 C150 244 170 240 186 258"/><path d="M272 234 C250 244 230 240 214 258"/>
+              <path d="M146 196 C166 212 188 210 198 232"/><path d="M254 196 C234 212 212 210 202 232"/>
+              <path d="M118 322 C150 334 180 326 200 342"/><path d="M282 322 C250 334 220 326 200 342"/>
+              <path d="M168 360 C188 380 188 402 186 432"/><path d="M232 360 C214 380 214 402 216 432"/>
+            </g>
+          </g>
+        </g>
+
+        <rect width="460" height="540" filter="url(#grain)" opacity=".2"/>
+
+        <text x="26" y="54" font-family="Public Sans, sans-serif" font-weight="700" font-size="30" fill="#EAF3FF" opacity=".92">R</text>
+        <text x="26" y="520" font-family="Public Sans, sans-serif" font-size="12" fill="#8FA8C9">knee, front view</text>
+
+        <!-- doctor's marker -->
+        <path d="M168 292 C166 262 230 250 322 258 C392 264 388 318 300 326 C220 332 158 322 168 290 C172 270 210 256 262 254" fill="none" stroke="#FFE066" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <g font-family="Kalam, 'Segoe Print', cursive" font-size="22" fill="#FFE066">
+          <text x="22" y="112">we'll point at</text>
+          <text x="22" y="140">your X-ray and</text>
+          <text x="22" y="168">explain it</text>
+        </g>
+        <path d="M60 182 C66 222 104 252 160 272 M142 256 L161 272 L139 281" fill="none" stroke="#FFE066" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </figure>
+  </section>
+
+  <div class="wrap">
+    <dl class="rail" aria-label="Contact details">
+      <div><dt>Phone</dt><dd><a href="tel:+919876543210">+91 98765 43210</a></dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/919876543210?text=Hello%2C%20I%20would%20like%20to%20book%20a%20visit." target="_blank" rel="noopener">Start a chat</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:hello@kshema-clinic.example">hello@kshema-clinic.example</a></dd></div>
+      <div><dt>Clinic</dt><dd><a href="#contact">Shop 4, Lotus Arcade, Station Road</a></dd></div>
+    </dl>
+  </div>
+
+  <section class="block wrap" id="where-it-hurts" aria-labelledby="h-hurts">
+    <div class="split">
+      <div>
+        <h2 id="h-hurts">Where does it hurt?</h2>
+        <p class="muted">Pick the part that is troubling you. A message opens on WhatsApp, ready to send.</p>
+        <p class="note">not sure which one is yours? just call, we'll sort it out together</p>
+      </div>
+      <div class="rows">
+        <a class="row" href="https://wa.me/919876543210?text=Hello%2C%20I%20have%20neck%20or%20shoulder%20pain.%20Can%20I%20book%20a%20visit%3F" target="_blank" rel="noopener">
+          <h3>Neck and shoulders</h3>
+          <p>Neck pain, a stiff or frozen shoulder, pain when you lift your arm.</p>
+          <span class="ask">Ask on WhatsApp</span>
+        </a>
+        <a class="row" href="https://wa.me/919876543210?text=Hello%2C%20I%20have%20back%20or%20hip%20pain.%20Can%20I%20book%20a%20visit%3F" target="_blank" rel="noopener">
+          <h3>Back and hips</h3>
+          <p>Lower back pain, pain running down a leg, hip pain when walking or sitting.</p>
+          <span class="ask">Ask on WhatsApp</span>
+        </a>
+        <a class="row" href="https://wa.me/919876543210?text=Hello%2C%20I%20have%20knee%20pain.%20Can%20I%20book%20a%20visit%3F" target="_blank" rel="noopener">
+          <h3>Knees</h3>
+          <p>Pain on stairs, swelling, locking, or a knee that gives way.</p>
+          <span class="ask">Ask on WhatsApp</span>
+        </a>
+        <a class="row" href="https://wa.me/919876543210?text=Hello%2C%20I%20have%20elbow%2C%20wrist%20or%20hand%20pain.%20Can%20I%20book%20a%20visit%3F" target="_blank" rel="noopener">
+          <h3>Elbows, wrists and hands</h3>
+          <p>Tennis elbow, numb or tingling fingers, wrist pain after a fall.</p>
+          <span class="ask">Ask on WhatsApp</span>
+        </a>
+        <a class="row" href="https://wa.me/919876543210?text=Hello%2C%20I%20have%20foot%20or%20ankle%20pain.%20Can%20I%20book%20a%20visit%3F" target="_blank" rel="noopener">
+          <h3>Feet and ankles</h3>
+          <p>Sprains, heel pain, pain that started after a twist.</p>
+          <span class="ask">Ask on WhatsApp</span>
+        </a>
+        <a class="row" href="https://wa.me/919876543210?text=Hello%2C%20I%20have%20an%20injury%20and%20need%20to%20be%20seen.%20What%20should%20I%20do%3F" target="_blank" rel="noopener">
+          <h3>Fractures and injuries</h3>
+          <p>Falls, accidents and sports injuries: assessment, plaster or splint, and follow-up.</p>
+          <span class="ask">Ask on WhatsApp</span>
+        </a>
+        <a class="row" href="https://wa.me/919876543210?text=Hello%2C%20I%20would%20like%20to%20bring%20my%20child%20for%20a%20bone%20or%20joint%20check." target="_blank" rel="noopener">
+          <h3>Children</h3>
+          <p>Injuries, flat feet, bow legs or a way of walking that worries you.</p>
+          <span class="ask">Ask on WhatsApp</span>
+        </a>
+        <a class="row" href="https://wa.me/919876543210?text=Hello%2C%20I%20would%20like%20to%20know%20about%20physiotherapy%20after%20an%20injury." target="_blank" rel="noopener">
+          <h3>Rehab and physiotherapy</h3>
+          <p>Guided exercises after an injury, so you can get back to your routine.</p>
+          <span class="ask">Ask on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="visit-band">
+    <section class="block wrap" id="first-visit" aria-labelledby="h-visit">
+      <h2 id="h-visit">What happens at your first visit</h2>
+      <ol class="steps">
+        <li><h3>Tell us what is wrong</h3><p>We start by listening. When did it begin, what makes it worse, what have you tried?</p></li>
+        <li><h3>A careful check</h3><p>The doctor looks at the joint, how it moves and how strong it is.</p></li>
+        <li><h3>Scans, only if needed</h3><p>An X-ray or other test is advised when it will change the plan, not as routine.</p></li>
+        <li><h3>A plan in plain words</h3><p>We explain what we found and what the options are, and write the plan down for you.</p></li>
+      </ol>
+      <p class="bring">please bring old reports, X-rays and the medicines you take</p>
+    </section>
+  </div>
+
+  <section class="block wrap" id="doctor" aria-labelledby="h-doctor">
+    <div class="doctor">
+      <div class="stamp" role="img" aria-label="Doctor's stamp: Dr. Arvind Rao, MS Orthopaedics, registration number 00000">
+        <strong>Dr. Arvind Rao</strong>
+        <span>MS (Orthopaedics)</span>
+        <span>Reg. No. 00000</span>
+      </div>
+      <div>
+        <h2 id="h-doctor">One doctor, no rush</h2>
+        <p>Kshema is a single-doctor clinic, so you see the same person every time. Dr. Rao asks first, examines, and explains what he finds before suggesting anything.</p>
+        <p>Plaster and splint work and physiotherapy planning happen in the same clinic, so you do not have to run between places.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block wrap" id="contact" aria-labelledby="h-contact" style="padding-top:0">
+    <div class="contact">
+      <div>
+        <h2 id="h-contact">Visit the clinic</h2>
+        <div class="slip">
+          <h3>Clinic hours</h3>
+          <table class="times">
+            <tbody>
+              <tr data-days="Mon Tue Wed Thu Fri Sat"><th scope="row"><span>Monday to Saturday</span></th><td>10 am to 1:30 pm<br>5 pm to 8 pm</td></tr>
+              <tr data-days="Sun"><th scope="row"><span>Sunday</span></th><td>By appointment</td></tr>
+            </tbody>
+          </table>
+          <address class="addr">Kshema Bone &amp; Joint Clinic<br>Shop 4, Lotus Arcade, Station Road<br>Sample City 000000</address>
+
+          <svg class="map" viewBox="0 0 440 280" role="img" aria-label="Hand-drawn sketch map. The clinic is in Lotus Arcade on Station Road, near the bus stop.">
+            <defs>
+              <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="7" stroke="#2236A8" stroke-opacity=".3" stroke-width="1.6"/></pattern>
+            </defs>
+            <g fill="none" stroke="#2236A8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M0 36 H440" stroke-width="10" stroke-dasharray="2 10" stroke-opacity=".6"/>
+              <path d="M0 31 H440 M0 41 H440" stroke-width="2"/>
+              <path d="M0 150 C80 146 160 154 440 148"/>
+              <path d="M0 186 C90 182 170 190 440 184"/>
+              <path d="M300 52 L302 148 M332 52 L334 148 M300 188 L298 276 M332 186 L334 276"/>
+              <rect x="150" y="62" width="130" height="72" rx="6" fill="url(#hatch)"/>
+              <rect x="346" y="62" width="76" height="72" rx="6" fill="url(#hatch)"/>
+              <rect x="20" y="62" width="70" height="72" rx="6" fill="url(#hatch)"/>
+              <rect x="20" y="200" width="70" height="66" rx="6" fill="url(#hatch)"/>
+              <rect x="346" y="200" width="76" height="66" rx="6" fill="url(#hatch)"/>
+            </g>
+            <path d="M130 214 C150 200 262 200 280 216 C292 232 272 258 204 260 C146 262 122 238 130 214 Z" fill="#FFE066"/>
+            <rect x="118" y="200" width="170" height="66" rx="6" fill="none" stroke="#2236A8" stroke-width="2.4"/>
+            <g font-family="Kalam, 'Segoe Print', cursive" fill="#2236A8" text-anchor="middle">
+              <text x="203" y="244" font-size="20" font-weight="700">Kshema Clinic</text>
+              <text x="203" y="222" font-size="14">Lotus Arcade</text>
+              <text x="226" y="172" font-size="17">Station Road</text>
+              <text x="316" y="172" font-size="14">bus stop</text>
+              <text x="96" y="22" font-size="14">to railway station</text>
+            </g>
+          </svg>
+
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Lotus+Arcade+Station+Road" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Get directions
+          </a>
+          <!-- Replace the sketch map and the link above with the clinic's real Google Maps embed and link. -->
+        </div>
+      </div>
+
+      <div>
+        <h2>Send us a message</h2>
+        <!-- To go live: set action to your form service (for example https://formspree.io/f/YOUR_ID), method="POST", and data-live="true". -->
+        <form id="contactForm" data-live="false" action="#" method="POST">
+          <label class="field"><span>Your name</span><input id="f-name" name="name" type="text" autocomplete="name" required></label>
+          <label class="field"><span>Phone number</span><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+          <label class="field"><span>What is troubling you?</span><textarea name="message" rows="4" required></textarea></label>
+          <label class="field"><span>Best time for us to call</span>
+            <select name="time"><option>Morning</option><option>Evening</option><option>Any time</option></select>
+          </label>
+          <button class="btn btn-blue" type="submit">Send message</button>
+          <p class="sent" id="sent" role="status" hidden></p>
+        </form>
+        <p class="emergency">In an emergency, call 112 or go to the nearest hospital. Do not wait for a reply to this form.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Kshema Bone &amp; Joint Clinic</strong></p>
+    <p>Shop 4, Lotus Arcade, Station Road, Sample City 000000<br><a href="tel:+919876543210">+91 98765 43210</a> and <a href="mailto:hello@kshema-clinic.example">hello@kshema-clinic.example</a></p>
+    <p class="fine">This is a sample website design made for demonstration. The clinic, the doctor and every contact detail on this page are fictional.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Quick contact">
+  <a href="tel:+919876543210"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a>
+  <a class="wa" href="https://wa.me/919876543210?text=Hello%2C%20I%20would%20like%20to%20book%20a%20visit." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>WhatsApp</a>
+  <a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Find us</a>
+</nav>
+
+<!-- Live chat. This is a demo widget. For the real site, paste the clinic's tawk.to (or similar) script here and delete this block. -->
+<button class="chat-fab" id="chatFab" type="button" aria-expanded="false" aria-controls="chatPanel">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+  Chat with us
+</button>
+<section class="chat" id="chatPanel" hidden aria-label="Chat with the clinic">
+  <header>
+    <div><strong>Kshema Clinic</strong><span data-open-status>Clinic hours below</span></div>
+    <button type="button" id="chatClose" aria-label="Close chat">&times;</button>
+  </header>
+  <div class="chat-log" id="chatLog" aria-live="polite"></div>
+  <div class="chat-quick" id="chatQuick">
+    <button type="button" data-q="hours">Clinic hours</button>
+    <button type="button" data-q="book">Book a visit</button>
+    <button type="button" data-q="where">Where are you?</button>
+  </div>
+  <form id="chatForm">
+    <label for="chatInput" style="position:absolute;left:-999px">Your message</label>
+    <input id="chatInput" type="text" placeholder="Type a question" autocomplete="off">
+    <button type="submit" aria-label="Send on WhatsApp">Send</button>
+  </form>
+  <p class="chat-note">Demo chat. Send opens WhatsApp. On the live site this is the clinic's own chat tool.</p>
+</section>
+
+<script>
+(function () {
+  var SLOTS = [[600, 810], [1020, 1200]]; /* 10:00-13:30 and 17:00-20:00, Mon to Sat */
+  var DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  var FULL = { Mon: 'Monday', Tue: 'Tuesday', Wed: 'Wednesday', Thu: 'Thursday', Fri: 'Friday', Sat: 'Saturday' };
+
+  function nowIST() {
+    var p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Kolkata', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' })
+      .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    return { day: p.weekday, mins: (parseInt(p.hour, 10) % 24) * 60 + parseInt(p.minute, 10) };
+  }
+  function fmt(m) {
+    var h = Math.floor(m / 60), mm = m % 60;
+    return (((h + 11) % 12) + 1) + (mm ? ':' + (mm < 10 ? '0' : '') + mm : '') + (h >= 12 ? ' pm' : ' am');
+  }
+  function status(n) {
+    var i;
+    if (n.day !== 'Sun') {
+      for (i = 0; i < SLOTS.length; i++) {
+        if (n.mins >= SLOTS[i][0] && n.mins < SLOTS[i][1]) return { state: 'open', text: 'Open now, until ' + fmt(SLOTS[i][1]) };
+      }
+      for (i = 0; i < SLOTS.length; i++) {
+        if (n.mins < SLOTS[i][0]) return { state: 'closed', text: 'Closed now, opens at ' + fmt(SLOTS[i][0]) };
+      }
+    }
+    var idx = DAYS.indexOf(n.day), k = 1, nd;
+    do { nd = DAYS[(idx + k) % 7]; k++; } while (nd === 'Sun');
+    return { state: 'closed', text: 'Closed now, opens ' + (k - 1 === 1 ? 'tomorrow' : FULL[nd]) + ' at ' + fmt(SLOTS[0][0]) };
+  }
+  function refresh() {
+    var n = nowIST(), s = status(n);
+    document.querySelectorAll('[data-open-status]').forEach(function (el) {
+      el.textContent = s.text;
+      el.setAttribute('data-state', s.state);
+    });
+    document.querySelectorAll('[data-days]').forEach(function (tr) {
+      tr.classList.toggle('today', tr.getAttribute('data-days').split(' ').indexOf(n.day) > -1);
+    });
+  }
+  refresh();
+  setInterval(refresh, 60000);
+
+  /* Contact form (demo mode until data-live="true") */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function (e) {
+    if (form.getAttribute('data-live') === 'true') return;
+    e.preventDefault();
+    var first = document.getElementById('f-name').value.trim().split(' ')[0] || 'there';
+    var out = document.getElementById('sent');
+    out.innerHTML = '';
+    out.appendChild(document.createTextNode('Thank you, ' + first + '. We will call you back during clinic hours.'));
+    var small = document.createElement('small');
+    small.textContent = 'Demo: on the live site this message is emailed to the clinic.';
+    out.appendChild(small);
+    out.hidden = false;
+    form.reset();
+  });
+
+  /* Chat widget (demo) */
+  var fab = document.getElementById('chatFab'), panel = document.getElementById('chatPanel'),
+      log = document.getElementById('chatLog'), quick = document.getElementById('chatQuick'),
+      cf = document.getElementById('chatForm'), ci = document.getElementById('chatInput');
+  var REPLIES = {
+    hours: 'We are open Monday to Saturday, 10 am to 1:30 pm and 5 pm to 8 pm. Sundays by appointment.',
+    book: 'Call +91 98765 43210, or type your preferred day below and send it on WhatsApp. We will confirm the time.',
+    where: 'Shop 4, Lotus Arcade, Station Road. The sketch map under "Visit and contact" shows the way.'
+  };
+  function add(text, who) {
+    var p = document.createElement('p');
+    p.className = 'msg ' + who;
+    p.textContent = text;
+    log.appendChild(p);
+    log.scrollTop = log.scrollHeight;
+  }
+  function openChat() {
+    panel.hidden = false;
+    fab.setAttribute('aria-expanded', 'true');
+    if (!log.children.length) add('Hello! How can we help today?', 'bot');
+    ci.focus();
+  }
+  function closeChat() {
+    panel.hidden = true;
+    fab.setAttribute('aria-expanded', 'false');
+    fab.focus();
+  }
+  fab.addEventListener('click', function () { panel.hidden ? openChat() : closeChat(); });
+  document.getElementById('chatClose').addEventListener('click', closeChat);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) closeChat(); });
+  quick.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-q]');
+    if (!b) return;
+    add(b.textContent, 'me');
+    setTimeout(function () { add(REPLIES[b.getAttribute('data-q')], 'bot'); }, 350);
+  });
+  cf.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var t = ci.value.trim();
+    if (!t) return;
+    window.open('https://wa.me/919876543210?text=' + encodeURIComponent(t), '_blank', 'noopener');
+    ci.value = '';
+  });
+})();
+</script>
+</body>
+</html>
